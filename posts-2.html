@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>글 목록 (2/2) · t3b05-dc-coin-sale</title>
+  <meta name="description" content="t3b05-dc-coin-sale에 올라온 글 목록입니다.">
+  <link rel="canonical" href="https://deungchon-song-trend.namanavi.com/posts-2.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+ :root {
+ --color-primary: #00ffff;
+ --color-secondary: #ff00ff;
+ --color-background: #000000;
+ --color-text: #ffffff;
+ --color-accent: #ffff00;
+ --font-family-heading: 'Press Start 2P', cursive;
+ --font-family-body: 'VT323', monospace;
+ --spacing-unit: 1rem;
+ --border-radius: 0;
+ --font-size-base: 1rem;
+ --font-size-h1: 3rem;
+ --font-size-h2: 2.5rem;
+ --font-size-h3: 2rem;
+ --line-height-base: 1.6;
+ }
+
+ /* Basic Reset & Typography */
+ * {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ }
+
+ html {
+ font-size: var(--font-size-base);
+ line-height: var(--line-height-base);
+ font-family: var(--font-family-body);
+ color: var(--color-text);
+ background-color: var(--color-background);
+ }
+
+ body {
+ display: flex;
+ flex-direction: column;
+ min-height: 100vh;
+ }
+
+ h1, h2, h3, h4, h5, h6 {
+ font-family: var(--font-family-heading);
+ margin-bottom: calc(var(--spacing-unit) * 1.5);
+ line-height: 1.2;
+ text-transform: uppercase;
+ }
+
+ h1 {
+ font-size: var(--font-size-h1);
+ color: var(--color-primary);
+ }
+
+ h2 {
+ font-size: var(--font-size-h2);
+ color: var(--color-secondary);
+ }
+
+ h3 {
+ font-size: var(--font-size-h3);
+ color: var(--color-accent);
+ }
+
+ p {
+ margin-bottom: var(--spacing-unit);
+ }
+
+ a {
+ color: var(--color-primary);
+ text-decoration: none;
+ transition: color 0.3s ease;
+ }
+
+ a:hover {
+ color: var(--color-accent);
+ text-decoration: underline;
+ }
+
+ /* Layout & Structure */
+ .random-container-full {
+ width: 100%;
+ padding: calc(var(--spacing-unit) * 2) 0;
+ }
+
+ .random-container-content {
+ width: 90%;
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 0 calc(var(--spacing-unit) * 1);
+ }
+
+ section {
+ padding: calc(var(--spacing-unit) * 3) 0;
+ }
+
+ /* Header & Navigation */
+ header {
+ background-color: var(--color-background);
+ padding: var(--spacing-unit) 0;
+ border-bottom: 2px solid var(--color-primary);
+ }
+
+ nav {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ }
+
+ .logo {
+ font-family: var(--font-family-heading);
+ font-size: 2rem;
+ color: var(--color-primary);
+ text-decoration: none;
+ }
+
+ .nav-links {
+ list-style: none;
+ display: flex;
+ gap: var(--spacing-unit) * 2;
+ }
+
+ .nav-links a {
+ color: var(--color-text);
+ font-weight: bold;
+ text-transform: uppercase;
+ }
+
+ .nav-links a:hover {
+ color: var(--color-accent);
+ }
+
+ .hamburger-menu {
+ display: none;
+ cursor: pointer;
+ color: var(--color-primary);
+ font-size: 2rem;
+ }
+
+ /* Main Content Styling */
+ main {
+ flex-grow: 1;
+ padding: calc(var(--spacing-unit) * 3) 0;
+ }
+
+ .content-section {
+ margin-bottom: calc(var(--spacing-unit) * 3);
+ }
+
+ .content-section h2 {
+ margin-bottom: calc(var(--spacing-unit) * 2);
+ border-bottom: 2px solid var(--color-secondary);
+ padding-bottom: calc(var(--spacing-unit) * 0.5);
+ }
+
+ .card {
+ background-color: rgba(255, 255, 255, 0.05);
+ padding: calc(var(--spacing-unit) * 2);
+ margin-bottom: var(--spacing-unit);
+ border: 1px solid var(--color-primary);
+ border-radius: var(--border-radius);
+ position: relative;
+ }
+
+ .card-title {
+ color: var(--color-accent);
+ margin-bottom: var(--spacing-unit);
+ font-size: 1.5rem;
+ }
+
+ .card-content p {
+ margin-bottom: var(--spacing-unit);
+ }
+
+ /* Footer */
+ footer {
+ background-color: var(--color-background);
+ padding: var(--spacing-unit) 0;
+ border-top: 2px solid var(--color-secondary);
+ text-align: center;
+ margin-top: auto;
+ }
+
+ footer p {
+ margin: 0;
+ font-size: 0.9rem;
+ color: rgba(255, 255, 255, 0.7);
+ }
+
+ /* Responsive Adjustments */
+ @media (max-width: 768px) {
+ .nav-links {
+ display: none;
+ flex-direction: column;
+ position: absolute;
+ top: 60px;
+ left: 0;
+ width: 100%;
+ background-color: var(--color-background);
+ padding: var(--spacing-unit);
+ border-top: 2px solid var(--color-primary);
+ z-index: 10;
+ }
+
+ .nav-links.active {
+ display: flex;
+ }
+
+ .nav-links li {
+ margin-bottom: var(--spacing-unit);
+ }
+
+ .hamburger-menu {
+ display: block;
+ }
+
+ h1 {
+ font-size: 2.5rem;
+ }
+
+ h2 {
+ font-size: 2rem;
+ }
+
+ h3 {
+ font-size: 1.75rem;
+ }
+ }
+ </style>
+  <meta property="og:title" content="글 목록 (2/2) · t3b05-dc-coin-sale">
+  <meta property="og:description" content="t3b05-dc-coin-sale에 올라온 글 목록입니다.">
+  <meta property="og:url" content="https://deungchon-song-trend.namanavi.com/posts-2.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+  <div class="container">
+    <header>
+ <div class="random-container-content">
+ <nav>
+ <a href="/" class="logo">등촌송트렌드</a>
+ <div class="hamburger-menu">&#9776;</div>
+ <ul class="nav-links">
+ <li><a href="/">홈</a></li>
+ <li><a href="/info">정보</a></li>
+ <li><a href="/tip">팁</a></li>
+ <li><a href="/faq">FAQ</a></li>
+ </ul>
+ </nav>
+ </div>
+ </header>
+    <main>
+      <h1>글 목록</h1>
+      <p>전체 38개 · 2/2 페이지</p>
+      <ul class="post-list">
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0375.html">등촌 코인노래방 할인 혜택보다 중요한 마곡 가라오케 추천정보 예약팁</a>
+        <p class="post-item__summary">등촌 코인노래방 할인 정보에 익숙해진 사람들은 종종 고가의 서비스인 가라오케 예약에서 실수를 저지릅니다. 가장 흔한 실패 지점은 예약 시점에 모든 상세 내용을 구두로만 합의하고 기록을 남기지 않는 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0376.html">등촌 코인노래방 할인 리스트를 활용한 마곡 유흥 추천정보 체크리스트</a>
+        <p class="post-item__summary">등촌 코인노래방 할인 정보를 찾는 꼼꼼함을 마곡 지역 유흥 시설 방문에도 적용해 봅시다. 방문 전 가장 먼저 확인해야 할 항목은 해당 업체의 물리적 위치와 대중교통 접근성입니다. 이동 시간이 길어지</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0377.html">등촌 코인노래방 할인 혜택 확인하고 떠나는 합정 노래방 추천정보</a>
+        <p class="post-item__summary">오랜만에 만난 친구들과 저녁 식사를 마친 뒤 자연스럽게 마이크를 잡고 싶어지는 순간이 찾아옵니다. 익숙한 동네를 벗어나 새로운 곳을 탐색할 때는 등촌 코인노래방 할인 정보를 비교해보는 습관이 도움을</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0378.html">등촌 코인노래방 할인 대신 알아두면 좋은 연남 클럽 추천정보</a>
+        <p class="post-item__summary">흔히 클럽이라고 하면 무조건 늦은 밤에만 즐겨야 한다는 오해를 하는 경우가 많습니다. 물론 밤이 깊어질수록 분위기가 고조되는 것은 사실이지만, 이른 저녁 시간대에도 나름의 매력을 발견할 수 있습니다</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0379.html">등촌 코인노래방 할인 정보 확인하고 고르는 합정 셔츠룸 추천정보</a>
+        <p class="post-item__summary">공간을 예약하기 전에는 인원 구성이 가장 먼저 고려되어야 할 충족 조건입니다. 많은 인원이 움직일수록 예약 가능한 공간의 크기와 서비스 항목을 세밀하게 따져봐야 합니다. 등촌 코인노래방 할인 혜택을</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0380.html">등촌 코인노래방 할인 만큼 중요한 공덕 가라오케 추천정보</a>
+        <p class="post-item__summary">여러분은 평소 장소를 선택할 때 무엇을 가장 우선순위에 두고 결정하시나요. 가격대가 합리적인지 아니면 서비스 품질이 우수한지가 매번 고민의 대상이 될 것입니다. 등촌 코인노래방 할인 정보를 검색하던</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0381.html">등촌 코인노래방 할인 활용 노하우와 상수 마사지 추천정보 안내</a>
+        <p class="post-item__summary">일상의 피로를 풀기 위해 많은 이들이 찾는 서비스 중 하나가 바로 마사지입니다. 등촌 코인노래방 할인 정보를 찾는 분들이라면 합리적인 소비에 관심이 많으실 텐데, 마사지 역시 신뢰도 높은 곳을 선택</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0382.html">등촌 코인노래방 할인 지식과 비교하는 망원 노래방 추천정보의 기준</a>
+        <p class="post-item__summary">노래방을 선택할 때 가격은 가장 민감한 요소 중 하나입니다. 등촌 코인노래방 할인 이벤트를 적절히 이용하는 안목이 있다면, 망원 지역의 노래방을 찾을 때도 자신만의 기준을 정할 수 있습니다. 크게 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0383.html">등촌 코인노래방 할인 팁보다 중요한 홍대 노래방 추천정보 예약법</a>
+        <p class="post-item__summary">많은 분이 예약을 가볍게 여기다가 당일 현장에서 당황하는 경우가 많습니다. 등촌 코인노래방 할인 혜택을 놓치지 않으려는 분들도 가끔 홍대의 번화가에서 낭패를 보곤 합니다. 예약을 준비할 때 가장 먼</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0384.html">등촌 코인노래방 할인 체크리스트로 본 공덕 셔츠룸 추천정보 점검</a>
+        <p class="post-item__summary">새로운 공간을 방문할 때 가장 믿음직한 방법은 체크리스트를 만들어 하나씩 확인하는 것입니다. 등촌 코인노래방 할인 정보를 검증하는 방식처럼, 공덕 지역의 셔츠룸을 선택할 때도 접근성과 위치를 최우선</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260722-0385.html">등촌 코인노래방 할인 정보를 활용한 알짜 연남 유흥 추천정보 가이드</a>
+        <p class="post-item__summary">오랜만에 만난 친구들과 번화가를 찾았다가 어디로 향해야 할지 몰라 당황하는 경우가 많습니다. 특히 등촌 코인노래방 할인 이벤트를 즐겨 찾던 분들이라면 연남동 일대의 밤 문화 또한 유사한 경제적 혜택</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/interview-002-1y241cg.html">등촌 코인노래방 할인</a>
+        <p class="post-item__summary">등촌 지역에서 친구나 가족과 함께 스트레스를 해소하고 싶을 때 코인노래방은 아주 좋은 선택지입니다. 일반 노래방보다 저렴하고 원하는 만큼만 시간을 조절하여 이용할 수 있다는 장점 덕분에 많은 분이 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/juice-1.html">등촌 코인노래방 할인</a>
+        <p class="post-item__summary">등촌 지역에서는 젊은 이용자에게 부담 없는 가격으로 노래방을 즐길 수 있는 코인노래방 시설이 널리 자리 잡고 있습니다. 이러한 업소들은 주로 단시간 이용이나 소규모 모임, 가벼운 취미 생활에 적합하</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/juice-2.html">등촌 코인노래방 할인 정보</a>
+        <p class="post-item__summary">지역 내 코인노래방을 이용할 때 합리적인 비용을 찾아보는 분들이 많습니다. 특히 단골 고객이나 단체 이용자들은 가격 정보에 민감하게 반응하는 경향이 있습니다. 다양한 할인 행사는 소비자에게 실제 편</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/myth-001-1w4odc7.html">등촌 코인노래방 할인</a>
+        <p class="post-item__summary">등촌 지역에서 친구나 연인 혹은 혼자만의 시간을 보내고 싶을 때 코인노래방은 아주 훌륭한 선택지가 됩니다. 최근 많은 이용객이 방문하는 등촌 인근의 코인노래방들은 최신 음향 설비와 쾌적한 실내 환경</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/normal-1.html">등촌 코인노래방 할인 정보</a>
+        <p class="post-item__summary">등촌 일대의 코인노래방은 합리적인 가격에 노래를 즐길 수 있는 공간으로 인기를 끌고 있습니다. 특히 할인가 적용 시간이나 요일별 특별 이벤트가 종종 이루어지므로, 사전에 할인 정보를 확인하는 것이 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/normal-2.html">등촌 코인노래방 할인 정보 안내</a>
+        <p class="post-item__summary">등촌 지역에서 코인노래방을 이용한 경험이 있는 분들은 할인 혜택을 중요하게 고려하는 경향이 있습니다. 코인노래방은 대중적인 오락 시설로 자리 잡았으며, 가격 대비 쾌적한 환경을 찾는 이용자들이 많습</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/normal-3.html">등촌 코인노래방 할인 정보</a>
+        <p class="post-item__summary">등촌 지역에는 다양한 형태의 노래방 시설이 위치해 있으며, 이 중 코인노래방은 비교적 저렴한 비용으로 이용할 수 있는 공간으로 알려져 있습니다. 코인노래방은 개별 과금 방식으로 운영되는 경우가 많아</p>
+      </li>
+      </ul>
+    <nav class="pager">
+      <a class="pager__link" href="posts.html">1</a>
+      <span class="pager__current">2</span>
+    </nav>
+    </main>
+  </div>
+</body>
+</html>

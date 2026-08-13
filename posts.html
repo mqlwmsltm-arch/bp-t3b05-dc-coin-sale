@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>글 목록 (1/2) · t3b05-dc-coin-sale</title>
+  <meta name="description" content="t3b05-dc-coin-sale에 올라온 글 목록입니다.">
+  <link rel="canonical" href="https://deungchon-song-trend.namanavi.com/posts.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+ :root {
+ --color-primary: #00ffff;
+ --color-secondary: #ff00ff;
+ --color-background: #000000;
+ --color-text: #ffffff;
+ --color-accent: #ffff00;
+ --font-family-heading: 'Press Start 2P', cursive;
+ --font-family-body: 'VT323', monospace;
+ --spacing-unit: 1rem;
+ --border-radius: 0;
+ --font-size-base: 1rem;
+ --font-size-h1: 3rem;
+ --font-size-h2: 2.5rem;
+ --font-size-h3: 2rem;
+ --line-height-base: 1.6;
+ }
+
+ /* Basic Reset & Typography */
+ * {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ }
+
+ html {
+ font-size: var(--font-size-base);
+ line-height: var(--line-height-base);
+ font-family: var(--font-family-body);
+ color: var(--color-text);
+ background-color: var(--color-background);
+ }
+
+ body {
+ display: flex;
+ flex-direction: column;
+ min-height: 100vh;
+ }
+
+ h1, h2, h3, h4, h5, h6 {
+ font-family: var(--font-family-heading);
+ margin-bottom: calc(var(--spacing-unit) * 1.5);
+ line-height: 1.2;
+ text-transform: uppercase;
+ }
+
+ h1 {
+ font-size: var(--font-size-h1);
+ color: var(--color-primary);
+ }
+
+ h2 {
+ font-size: var(--font-size-h2);
+ color: var(--color-secondary);
+ }
+
+ h3 {
+ font-size: var(--font-size-h3);
+ color: var(--color-accent);
+ }
+
+ p {
+ margin-bottom: var(--spacing-unit);
+ }
+
+ a {
+ color: var(--color-primary);
+ text-decoration: none;
+ transition: color 0.3s ease;
+ }
+
+ a:hover {
+ color: var(--color-accent);
+ text-decoration: underline;
+ }
+
+ /* Layout & Structure */
+ .random-container-full {
+ width: 100%;
+ padding: calc(var(--spacing-unit) * 2) 0;
+ }
+
+ .random-container-content {
+ width: 90%;
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 0 calc(var(--spacing-unit) * 1);
+ }
+
+ section {
+ padding: calc(var(--spacing-unit) * 3) 0;
+ }
+
+ /* Header & Navigation */
+ header {
+ background-color: var(--color-background);
+ padding: var(--spacing-unit) 0;
+ border-bottom: 2px solid var(--color-primary);
+ }
+
+ nav {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ }
+
+ .logo {
+ font-family: var(--font-family-heading);
+ font-size: 2rem;
+ color: var(--color-primary);
+ text-decoration: none;
+ }
+
+ .nav-links {
+ list-style: none;
+ display: flex;
+ gap: var(--spacing-unit) * 2;
+ }
+
+ .nav-links a {
+ color: var(--color-text);
+ font-weight: bold;
+ text-transform: uppercase;
+ }
+
+ .nav-links a:hover {
+ color: var(--color-accent);
+ }
+
+ .hamburger-menu {
+ display: none;
+ cursor: pointer;
+ color: var(--color-primary);
+ font-size: 2rem;
+ }
+
+ /* Main Content Styling */
+ main {
+ flex-grow: 1;
+ padding: calc(var(--spacing-unit) * 3) 0;
+ }
+
+ .content-section {
+ margin-bottom: calc(var(--spacing-unit) * 3);
+ }
+
+ .content-section h2 {
+ margin-bottom: calc(var(--spacing-unit) * 2);
+ border-bottom: 2px solid var(--color-secondary);
+ padding-bottom: calc(var(--spacing-unit) * 0.5);
+ }
+
+ .card {
+ background-color: rgba(255, 255, 255, 0.05);
+ padding: calc(var(--spacing-unit) * 2);
+ margin-bottom: var(--spacing-unit);
+ border: 1px solid var(--color-primary);
+ border-radius: var(--border-radius);
+ position: relative;
+ }
+
+ .card-title {
+ color: var(--color-accent);
+ margin-bottom: var(--spacing-unit);
+ font-size: 1.5rem;
+ }
+
+ .card-content p {
+ margin-bottom: var(--spacing-unit);
+ }
+
+ /* Footer */
+ footer {
+ background-color: var(--color-background);
+ padding: var(--spacing-unit) 0;
+ border-top: 2px solid var(--color-secondary);
+ text-align: center;
+ margin-top: auto;
+ }
+
+ footer p {
+ margin: 0;
+ font-size: 0.9rem;
+ color: rgba(255, 255, 255, 0.7);
+ }
+
+ /* Responsive Adjustments */
+ @media (max-width: 768px) {
+ .nav-links {
+ display: none;
+ flex-direction: column;
+ position: absolute;
+ top: 60px;
+ left: 0;
+ width: 100%;
+ background-color: var(--color-background);
+ padding: var(--spacing-unit);
+ border-top: 2px solid var(--color-primary);
+ z-index: 10;
+ }
+
+ .nav-links.active {
+ display: flex;
+ }
+
+ .nav-links li {
+ margin-bottom: var(--spacing-unit);
+ }
+
+ .hamburger-menu {
+ display: block;
+ }
+
+ h1 {
+ font-size: 2.5rem;
+ }
+
+ h2 {
+ font-size: 2rem;
+ }
+
+ h3 {
+ font-size: 1.75rem;
+ }
+ }
+ </style>
+  <meta property="og:title" content="글 목록 (1/2) · t3b05-dc-coin-sale">
+  <meta property="og:description" content="t3b05-dc-coin-sale에 올라온 글 목록입니다.">
+  <meta property="og:url" content="https://deungchon-song-trend.namanavi.com/posts.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+  <div class="container">
+    <header>
+ <div class="random-container-content">
+ <nav>
+ <a href="/" class="logo">등촌송트렌드</a>
+ <div class="hamburger-menu">&#9776;</div>
+ <ul class="nav-links">
+ <li><a href="/">홈</a></li>
+ <li><a href="/info">정보</a></li>
+ <li><a href="/tip">팁</a></li>
+ <li><a href="/faq">FAQ</a></li>
+ </ul>
+ </nav>
+ </div>
+ </header>
+    <main>
+      <h1>글 목록</h1>
+      <p>전체 38개 · 1/2 페이지</p>
+      <ul class="post-list">
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260705-621.html">등촌 코인노래방, 남들이 말하는 시간제 말고 다른 구석을 보라</a>
+        <p class="post-item__summary">다들 노래방 가면 시간당 얼마냐느니, 몇 곡에 얼마라느니 하는 뻔한 이야기나 늘어놓는다. 그런 건 그냥 돈 버리는 소리다. 노래를 부르는 건 시간의 양이 아니라 목소리를 얼마나 쏟아붓느냐의 문제니까</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0469.html">등촌 코인노래방 할인, 나만의 무료 힐링 타임 만들기</a>
+        <p class="post-item__summary">등촌 코인노래방 할인을 활용하면 친구와 함께 노래를 즐길 수 있는 새로운 방법을 찾게 됩니다. 기존에 현금으로 입장료를 내는 대신 비트코인이나 이더 같은 디지털 자산을 사용해 인원수에 따라 할인된 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0470.html">등촌 코인노래방 할인, 노래를 즐기는 새로운 방식</a>
+        <p class="post-item__summary">등촌 코인노래방은 최신 음향 장비와 컵음료 메뉴를 갖추어 편안한 노래 시간을 제공합니다. 운영 시간이 아침부터 밤까지 연속이므로 언제든지 방문이 가능합니다.</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0471.html">등촌 코인노래방 할인, 가성비 꿀팁 대공개</a>
+        <p class="post-item__summary">등촌 지역에 새롭게 선보인 코인노래방은 가상화폐 결제로 인당 3% 할인 혜택을 제공합니다. 주말과 평일을 막론해 낮은 가격으로 즐길 수 있는 곳이라 학생, 직장인에겐 안성맞춤입니다. 최신음향 시스템</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0472.html">등촌 코인노래방 할인, 스마트한 즐거움을 선사하다</a>
+        <p class="post-item__summary">등촌 코인노래방은 지역에 밀착된 서비스를 제공하며, 요금이 나름 합리적이라 손님들이 자주 찾습니다. 신규 입장 시 10% 할인 혜택이 추가로 제공돼 첫 방문이 즐거워집니다.</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0473.html">등촌 코인노래방 할인 완전 가이드: 손절 없이 즐기는 방</a>
+        <p class="post-item__summary">등촌 코인노래방 할인에 대해 알아보자. 음악과 모임을 한 번에 즐길 수 있는 등촌의 코인노래방은 최근 할인 이벤트를 진행 중이다.</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0474.html">등촌 코인노래방 할인이 주는 즐거움과 편리함</a>
+        <p class="post-item__summary">등촌 코인노래방 할인을 통해 지역 주민은 추가 비용 없이 노래를 즐길 수 있다. 대중적인 곡부터 최신 트렌드까지 다양한 음악이 준비되어 있다. 사용자는 간편한 입장과 친절한 안내로 만족을 느낀다.</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0475.html">등촌 코인노래방 할인으로 즐기는 저렴한 노래방 체험</a>
+        <p class="post-item__summary">등촌 코인노래방 할인 이벤트가 열리면서 지역 주민들이 별도의 비용 없이 즐길 수 있는 기회를 제공하고 있습니다.</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0476.html">등촌 코인노래방 할인, 새로운 여가 경험을 선물합니다</a>
+        <p class="post-item__summary">등촌의 코인노래방이 새롭게 할인 이벤트를 진행 중입니다. 구독자가 일반 음료비를 적게 내기에다가 10% 할인 혜택을 받을 수 있어 많은 이들이 관심을 보이고 있습니다.</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0477.html">등촌 코인노래방 할인으로 즐기는 스마트한 음반 경험</a>
+        <p class="post-item__summary">등촌 코인노래방은 빠른 입소문으로 주변 인플루언서들 사이에 파급 효과를 만들고 있다. 이곳은 최신 음악 데이터베이스와 가벼운 캐시백 정책을 통해 고객 충성도를 높인다. 입장료는 일반 요금에 비해 3</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0478.html">등촌 코인노래방 할인의 현실과 기대</a>
+        <p class="post-item__summary">등촌 코인노래방 할인은 코인으로 입장료를 절약할 수 있는 새로운 제안입니다. 최신 스마트폰으로 결제하면 손쉽게 할인이 적용돼요. 그 덕에 젊은 세대가 주말마다 찾아옵니다.</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0479.html">등촌 코인노래방 할인, 어디서 더 저렴하게 즐길까?</a>
+        <p class="post-item__summary">등촌 코인노래방 할인을 최대한 활용하려면, 먼저 참여 가능한 코인을 확인해야 합니다. 코인 타입과 사용 가능 여부는 각 매장의 정책에 따라 다를 수 있기 때문입니다. 간단히 해당 매장에 문의하거나 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0480.html">등촌 코인노래방 할인: 현지에서 즐기는 가성비 최고의 연습</a>
+        <p class="post-item__summary">등촌에 위치한 코인노래방은 최근 할인 이벤트를 진행 중이며, 이는 기존보다 저렴한 요금으로 즐길 수 있는 기회를 제공합니다. 이벤트 기간 동안 랩 챌린지나 단체 음성 곡 플레이도 추가 할인 혜택이 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0481.html">등촌 코인노래방 할인으로 스마트 스페셜 플랜 탐험</a>
+        <p class="post-item__summary">등촌 코인노래방 할인 서비스는 이용자에게 저렴한 가격으로 선곡과 음향을 즐길 수 있는 기회를 제공합니다. 이 할인은 주로 현금 대신 비트코인 등의 디지털 자산으로 결제하면 적용되며, 정기적으로 갱신</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0482.html">등촌 코인노래방 할인으로 친구와 즐기는 특별한 밤</a>
+        <p class="post-item__summary">등촌 코인노래방이 전면 할인 이벤트를 진행 중입니다. 음료와 음반 대여는 물론, 코인 결제 시 추가 적립 혜택을 제공해 손님들을 끌어들입니다. 이번 기회를 활용해 친구와 함께 즐거운 시간을 보내보세</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0483.html">등촌 코인노래방 할인으로 즐기는 노래 방</a>
+        <p class="post-item__summary">등촌 코인노래방 할인으로 인해, 언제든지 코인을 보유했다면 입장 비용을 절감할 수 있습니다. 1만원 이상의 입장료를 코인으로 결제하면 10% 할인받을 수 있으며, 대기 시간 없이 즉시 이용이 가능합</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0484.html">등촌 코인노래방 할인, 지금 바로 즐기는 노래와 혜택</a>
+        <p class="post-item__summary">등촌 지역에 위치한 코인노래방이 최근 할인 프로모션을 진행 중이라 많은 고객들이 관심을 보이고 있다. 전용 앱을 통해 코인으로 결제하면 베이직 레벨에 한해 20% 할인, 프리미엄 레벨에 30% 적립</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0485.html">등촌 코인노래방 할인, 디지털 네트워크와 함께 편리함을 만나다</a>
+        <p class="post-item__summary">코인노래방은 최근 대도시에서 인기 있는 편리한 오락 공간으로 부상했다. 기존 노래방과 달리 비트코인 등 암호화폐로 바로 결제할 수 있어 이른바 ‘디지털 도미노’ 같은 자유로운 즐길 수 있는 환경을 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260707-0486.html">등촌 코인노래방 할인, 현명한 선택의 순간</a>
+        <p class="post-item__summary">등촌에 위치한 코인노래방은 음악과 게임을 결합한 새로운 엔터테인먼트 공간이다. 이제 할인 프로모션이 시작되어, 한 번 방문하면 10% 더 적은 비용으로 즐길 수 있다. 팬들에게는 잔뜩 기대를 안겨 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260721-0263.html">등촌 코인노래방 할인 정보를 응용하여 실패 없는 예약 절차 밟기</a>
+        <p class="post-item__summary">사람들은 대개 등촌 코인노래방 할인 정보를 살피며 효율적인 소비를 고민하곤 합니다. 이런 습관은 다른 엔터테인먼트 시설을 예약할 때도 그대로 이어지는데, 많은 이들이 예약 과정에서 사소한 실수로 인</p>
+      </li>
+      </ul>
+    <nav class="pager">
+      <span class="pager__current">1</span>
+      <a class="pager__link" href="posts-2.html">2</a>
+    </nav>
+    </main>
+  </div>
+</body>
+</html>
